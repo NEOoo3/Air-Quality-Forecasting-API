@@ -64,7 +64,7 @@ Make sure you have:
 Clone the repository:
 
 ```bash
-git clone https://github.com/ArjunKallatt/Hyper-Local-Air-Quality-Forecast.git
+git clone https://github.com/NEOoo3/Air-Quality-Forecasting-API.git
 cd Hyper-Local-Air-Quality-Forecast
 ```
 
